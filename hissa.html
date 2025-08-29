@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Business Listings — Hissa AI</title>
+  <meta name="description" content="Buy profitable online businesses. Verified metrics, documentation, and transfer support." />
+  <style>
+    :root {
+      --primary-color: #0070ba;
+      --secondary-color: #eef2ff;
+      --text-color: #111;
+      --text-light: #6b7280;
+      --card-bg: #fff;
+      --background: #f6f7fb;
+    }
+    
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    
+    body {
+      font-family: Inter, Arial, Helvetica, sans-serif;
+      background: var(--background);
+      color: var(--text-color);
+      line-height: 1.6;
+      padding: 20px;
+    }
+    
+    .wrap {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+    
+    header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      margin-bottom: 30px;
+      padding: 20px;
+      background: var(--card-bg);
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(16, 24, 40, 0.06);
+    }
+    
+    @media (min-width: 768px) {
+      header {
+        flex-direction: row;
+        text-align: left;
+      }
+    }
+    
+    .logo-container {
+      display: flex;
+      align-items: center;
+      margin-bottom: 15px;
+    }
+    
+    @media (min-width: 768px) {
+      .logo-container {
+        margin-bottom: 0;
+        margin-right: 20px;
+      }
+    }
+    
+    .logo {
+      width: 64px;
+      height: 64px;
+      margin-right: 15px;
+    }
+    
+    .header-text {
+      flex: 1;
+    }
+    
+    h1 {
+      font-size: 1.8rem;
+      margin: 0 0 8px 0;
+      color: #1a365d;
+    }
+    
+    .subtitle {
+      color: var(--text-light);
+      font-size: 1rem;
+      margin: 0;
+    }
+    
+    .card {
+      background: var(--card-bg);
+      border-radius: 12px;
+      padding: 24px;
+      margin: 24px 0;
+      box-shadow: 0 6px 20px rgba(16, 24, 40, 0.06);
+      display: flex;
+      flex-direction: column;
+    }
+    
+    @media (min-width: 768px) {
+      .card {
+        flex-direction: row;
+      }
+    }
+    
+    .card-content {
+      flex: 1;
+    }
+    
+    .card-sidebar {
+      margin-top: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 15px;
+      background: var(--secondary-color);
+      border-radius: 8px;
+    }
+    
+    @media (min-width: 768px) {
+      .card-sidebar {
+        margin-top: 0;
+        margin-left: 20px;
+        min-width: 180px;
+      }
+    }
+    
+    h2 {
+      font-size: 1.4rem;
+      margin: 0 0 12px 0;
+      color: #1a365d;
+    }
+    
+    .meta {
+      color: var(--text-light);
+      font-size: 0.95rem;
+      margin-bottom: 15px;
+    }
+    
+    .kpi {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 15px 0;
+    }
+    
+    .kpi div {
+      background: var(--secondary-color);
+      padding: 10px 14px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+    
+    .note {
+      font-size: 0.85rem;
+      color: var(--text-light);
+      margin-top: 15px;
+      line-height: 1.5;
+    }
+    
+    .buy {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 12px 20px;
+      background: var(--primary-color);
+      color: #fff;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background 0.3s;
+    }
+    
+    .buy:hover {
+      background: #005ea6;
+    }
+    
+    .qrcode {
+      width: 120px;
+      height: 120px;
+      margin-bottom: 10px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 8px;
+      background: white;
+    }
+    
+    .qrcode-label {
+      font-size: 0.8rem;
+      text-align: center;
+      color: var(--text-light);
+      margin-top: 5px;
+    }
+    
+    footer {
+      margin-top: 40px;
+      color: var(--text-light);
+      font-size: 0.85rem;
+      padding: 20px;
+      background: var(--card-bg);
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(16, 24, 40, 0.06);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo-container">
+        <!-- Hissa AI Branding Header as logo -->
+        <svg class="logo" viewBox="0 0 200 64" xmlns="http://www.w3.org/2000/svg">
+          <rect width="200" height="64" fill="#1a365d" rx="8" />
+          <text x="100" y="38" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="white" text-anchor="middle">Hissa AI</text>
+        </svg>
+        <div class="header-text">
+          <h1>Businesses For Sale</h1>
+          <p class="subtitle">Select a listing and purchase securely via PayPal</p>
+        </div>
+      </div>
+    </header>
+
+    <!-- Example listing (you can duplicate block for each listing) -->
+    <article class="card" id="listing-saas-1">
+      <div class="card-content">
+        <h2>Profitable Micro-SaaS — Niche B2B Tool</h2>
+        <p class="meta">Niche B2B tool. Fully documented and automated. Great fit for a technical buyer.</p>
+        <div class="kpi">
+          <div>$8.5k MRR</div>
+          <div>92% Margin</div>
+          <div>280+ Paying Users</div>
+        </div>
+        <p class="note">Tech: Next.js + PostgreSQL • Hosted on Vercel • Price: $245,000 (3.2x ARR)</p>
+
+        <!-- BUY BUTTON: opens PayPal sandbox link in new tab -->
+        <a class="buy" href="https://www.sandbox.paypal.com/ncp/payment/583MW475MUEF8" target="_blank" rel="noopener noreferrer">
+          Buy Listing — Pay with PayPal
+        </a>
+
+        <p class="note"><strong>Important:</strong> Do not transfer assets until you verify payment. Use an escrow service (recommended) or verify the PayPal transaction via your PayPal dashboard and server-side webhook (IPN / Webhooks).</p>
+      </div>
+      
+      <div class="card-sidebar">
+        <!-- QR Code for this listing -->
+        <svg class="qrcode" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+          <rect width="100" height="100" fill="white" />
+          <!-- Simplified representation of a QR code -->
+          <rect x="10" y="10" width="80" height="80" fill="none" stroke="#333" stroke-width="8" />
+          <rect x="30" y="30" width="40" height="40" fill="#333" />
+          <rect x="15" y="15" width="20" height="20" fill="#333" />
+          <rect x="65" y="15" width="20" height="20" fill="#333" />
+          <rect x="15" y="65" width="20" height="20" fill="#333" />
+        </svg>
+        <div class="qrcode-label">Scan to view details</div>
+      </div>
+    </article>
+
+    <!-- Another listing example -->
+    <article class="card" id="listing-content-1">
+      <div class="card-content">
+        <h2>Authority Finance Site — Affiliate</h2>
+        <p class="meta">Established personal finance site monetized with affiliates.</p>
+        <div class="kpi">
+          <div>$4.2k/mo profit</div>
+          <div>85k/mo organic visits</div>
+          <div>DR48 backlink profile</div>
+        </div>
+        <p class="note">Asking: $145,000 — Reply for full metrics deck and screenshots.</p>
+
+        <a class="buy" href="https://www.sandbox.paypal.com/ncp/payment/583MW475MUEF8" target="_blank" rel="noopener noreferrer">
+          Buy Listing — Pay with PayPal
+        </a>
+
+        <p class="note"><strong>Pro tip:</strong> after payment, exchange required proof (GA, GSC, Stripe/PayPal screenshots) and sign the transfer contract before handing over admin accounts.</p>
+      </div>
+      
+      <div class="card-sidebar">
+        <!-- QR Code for this listing -->
+        <svg class="qrcode" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+          <rect width="100" height="100" fill="white" />
+          <!-- Simplified representation of a QR code -->
+          <rect x="10" y="10" width="80" height="80" fill="none" stroke="#333" stroke-width="8" />
+          <rect x="30" y="30" width="40" height="40" fill="#333" />
+          <rect x="15" y="15" width="20" height="20" fill="#333" />
+          <rect x="65" y="15" width="20" height="20" fill="#333" />
+          <rect x="15" y="65" width="20" height="20" fill="#333" />
+        </svg>
+        <div class="qrcode-label">Scan to view details</div>
+      </div>
+    </article>
+
+    <footer>
+      <p><strong>Safety & workflow:</strong> Always use an escrow or verify payments via PayPal server-side webhooks before transferring ownership. Consider using Escrow.com for high-value transfers.</p>
+    </footer>
+  </div>
+</body>
+</html>
